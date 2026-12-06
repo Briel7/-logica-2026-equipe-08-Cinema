@@ -1,0 +1,39 @@
+Primeira versão do codigo:
+__________________________
+Foi criado o vetor caracter assento[20], que contem os 20 lugares do cinema.
+Tambem foi criado o vetor lógico ocupado[20]
+Todos os assentos foram inicializados como livres
+Laço "para" para mostrar os assentos disponiveis assim que o sistema for inicializado
+Perguntar ao cliente qual assento ele deseja reservar e ler sua resposta
+Criação de um "se" para checar se o assento escolhido está entre as 20 opções disponiveis e devolver o feedback
+__________________________
+Segunda versão do codigo:
+__________________________
+Foi criado um menu, para dar a opção do cliente decidir o que quer fazer;
+se apertar 1 abrirá a reserva; se apertar 2 abrirá o menu de cancelamento; se apertar 0 fechará o menu
+Utilização de um "faça enquanto", para repetir o menu até que o cliente aperte "0", fechando o menu
+Criação da variavel "encontrou" para checar se o assento escolhido existe
+_________________________
+Terceira versão do codigo:
+_________________________
+Criada a primeira função, "mostrar()", para listar todos os assentos disponiveis dentro do menu
+Uma nova opção no menu, aperte 3 para listar todos os assentos disponiveis
+Criação de um titulo quando o sistema for inicializado e alteração de algumas mensagens
+_________________________
+Quarta versão do codigo:
+_________________________
+Criada uma segunda função: preco(), para mostrar o preço do ingresso
+uma nova opção no menu, aperte 4 para mostrar todos os assentos ocupados
+________________________
+Quinta versão do codigo (final):
+Criado o vetor cliente, para armazenar o nome de quem reservou cada assento
+Função total, que multiplica a quantidade de assentos reservados por 20, gerando o lucro total dos assentos reservados
+Função buscar cadastro, que procura pelo nome do cliente e informa os assentos reservados por ele
+Função consultar, que permite consultar um assento especifico e descobrir seu estado atual
+Criação da opção 5, aperte para consultar o faturamento total
+Criação da opção 6, aperte para buscar o cadastro de cliente
+Criação da opção 7, aperte para checar um assento individualmente
+Alteração do menu como caracter para cadeia, e criação de um bloqueio para algum numero que não esteja nas opções do menu
+
+
+
